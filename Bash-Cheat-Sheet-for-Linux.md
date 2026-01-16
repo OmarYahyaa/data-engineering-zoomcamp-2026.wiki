@@ -15,5 +15,5 @@
 * `> touch file_name` # Create an empty file if it does not already exist, or to update the access and modification timestamps of an existing file
 * `> echo "any_string_to_be_written" > file_name` # Write (overwrite) a file
 * `> echo "any_string_to_be_written" >> file_name` # Append to a file i.e write it in newline
-* `> echo 'PS1="> "'  > ~/.bashrc` # Appends a line to your bash configuration file that sets your shell prompt to a simple > symbol. 
+* `> echo 'PS1="> "'  > ~/.bashrc` # Overwrites your entire bash configuration and simplifies your terminal prompt 
 
