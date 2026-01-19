@@ -10,7 +10,7 @@
 * `> mkdir dir_name` # Make a directory (create a folder)
 * `> rmdir dir_name` # Removes a directory only if it’s empty
 * `> rm -rf path_to_dir` # Delete a directory even if it has files/subfolders
-* `> touch file_name` # Create an empty file if it does not already exist, or update the access and modification timestamps of an existing file
+* `> touch file_name` # Creates the file if missing, or updates its timestamps if it exists
 * `> echo "any_string_to_be_written" > file_name` # Write (overwrite) a file
 * `> echo "any_string_to_be_written" >> file_name` # Append to a file i.e write it in newline
 * `> echo 'PS1="> "'  > ~/.bashrc` # Overwrites your entire bash configuration and simplifies your terminal prompt 
