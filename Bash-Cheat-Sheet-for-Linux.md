@@ -5,8 +5,6 @@
 
 ***
 
-* `> whoami` # Prints the current username
-* `> hostname` # Shows the name of the machine you’re currently on
 * `> pwd` # Print Working Directory
 * `> ls` # list the content inside the directory
 * `> mkdir dir_name` # Make a directory (create a folder)
