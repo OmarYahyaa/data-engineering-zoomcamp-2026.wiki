@@ -16,4 +16,5 @@
 * `> echo "any_string_to_be_written" > file_name` # Write (overwrite) a file
 * `> echo "any_string_to_be_written" >> file_name` # Append to a file i.e write it in newline
 * `> echo 'PS1="> "'  > ~/.bashrc` # Overwrites your entire bash configuration and simplifies your terminal prompt 
+* `> mv old_dir_name new_dir_name` # Renames the directory with everything inside it
 
