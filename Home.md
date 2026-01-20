@@ -1,5 +1,5 @@
-# Welcome to the Data-Engineering-ZoomCamp-2026 wiki!
+Welcome to the Data-Engineering-ZoomCamp-2026 wiki!
 
-## We will cover the following topics:
+We will cover the following topics:
 1. [Linux from Zero to Hero](Linux-from-Zero-to-Hero)
 
