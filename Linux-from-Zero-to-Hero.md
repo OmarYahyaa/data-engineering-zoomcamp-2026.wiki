@@ -21,7 +21,7 @@
 ### Commands Cheat Sheet
 
 | Command | Description |
-| :---:  | --- |
+| ---  | --- |
 | `whoami` | Displays the username of the person currently logged into the shell session |
 | `hostname` | Displays the name of the computer or server you are currently using |
 | `pwd` | Displays the full, absolute path of the directory you are currently in |
@@ -36,7 +36,7 @@
 ### Shortcut Cheat Sheet
 
 | Shortcut | Description |
-| :---:  | --- |
+| ---  | --- |
 | `Up Arrow (↑)` | Scrolls backwards through your history (shows the most recent command first) |
 | `Tab` | Automatically completes the names of commands, files, or directories as you type |
 | `Ctrl + L` | Clears the visible terminal screen |
