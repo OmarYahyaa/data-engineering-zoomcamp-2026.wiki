@@ -1,15 +1,17 @@
 <h1 align="center">Linux from Zero to Hero</h1>
 
-> [!NOTE]
-> ### Quick rules (Bash/Linux)
-> - Bash is case-sensitive `A` ≠ `a`.
-> - Linux (and macOS) uses the forward slash (`/`) as the separator between directories in a file path, while Microsoft Windows traditionally uses the backslash (`\`).
-> - A forward slash (`/`) appended to the end of a name signifies that the item is a directory rather than a file.
->   - Use the command `ls -F` to verify.
-> - Any file or directory that starts with a dot (.) is considered hidden.
-> - Most Linux/Unix commands allow you to collect multiple single-letter flags under a single hyphen (`-`).
-> - Adding `--help` flag after any command will display a built-in manual or "cheat sheet" for a specific command.
+---
+### Quick rules (Bash/Linux)
 
+ 
+ - Bash is case-sensitive `A` ≠ `a`.
+ - Linux (and macOS) uses the forward slash (`/`) as the separator between directories in a file path, while Microsoft Windows traditionally uses the backslash (`\`).
+ - A forward slash (`/`) appended to the end of a name signifies that the item is a directory rather than a file.
+   - Use the command `ls -F` to verify.
+ - Any file or directory that starts with a dot (.) is considered hidden.
+ - Most Linux/Unix commands allow you to collect multiple single-letter flags under a single hyphen (`-`).
+ - Adding `--help` flag after any command will display a built-in manual or "cheat sheet" for a specific command.
+---
 ### Commands Cheat Sheet
 
 | Command | Description |
@@ -32,13 +34,14 @@
 | `sudo [command]` | Allows a permitted user to execute a command with the security privileges of the Superuser (also known as the root user) |
 | `cp` | Stands for "Copy." It is used to create a duplicate of a file or directory in a new location while keeping the original version intact<br>- Copy a file: `cp [source.txt] [destination.txt]` (This creates a second file with the new name)<br>- Copy to another folder: `cp [file.txt] [Documents/]` (This places a copy of the file inside the Documents folder)<br>- Copy and Rename: `cp [file.txt] [Documents/new_name.txt]` (Copies the file into a new folder and changes its name at the same time)<br>- `-r` (Recursive): Essential for copying directories.  |
 | `which [command]` | Used to identify the exact file system location of an executable program |
-
+---
 > [!WARNING]
 > In Linux, there is typically no Trash or Recycle Bin when using this command. Once you run `rm`, the data is generally unrecoverable.
 
 > [!TIP]
 > Use `rm -i` for confirmation before every deletion. This is highly recommended to prevent accidental data loss. 
 
+---
 ### Shortcut Cheat Sheet
 
 | Shortcut | Description |
