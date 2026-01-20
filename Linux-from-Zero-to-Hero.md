@@ -10,9 +10,6 @@
 > - Most Linux/Unix commands allow you to collect multiple single-letter flags under a single hyphen (`-`).
 > - Adding `--help` flag after any command will display a built-in manual or "cheat sheet" for a specific command.
 
-* `> rmdir dir_name` # Removes a directory only if it’s empty
-* `> echo "any_string_to_be_written" > file_name` # Write (overwrite) a file
-* `> echo "any_string_to_be_written" >> file_name` # Append to a file i.e write it in newline
 * `> echo 'PS1="> "'  > ~/.bashrc` # Overwrites your entire bash configuration and simplifies your terminal prompt 
 * `> mv old_dir_name new_dir_name` # Renames the directory with everything inside it
 
@@ -33,6 +30,8 @@
 | `touch [file_name]` | Creates the file if missing, or updates its timestamps if it exists |
 | `rm [filename]` | Deletes a single file<br>- `-rf`: A powerful and dangerous combination used to delete a directory and all its contents |
 | `rmdir [dir_name]` | Removes a directory only if it’s empty |
+| `cat [filename.txt]` | Primarily used to read the content of files and print them directly to the terminal screen (standard output)<br>- `cat > [newfile.txt]`, then type your content. Press `Ctrl + D` to save and exit<br>- `cat >> [existingfile.txt]` to start typing text that will be added to the end of the file without deleting current data<br>- `cat [file1 file2] > [merged_file.txt] combines several files into a new one` |
+| `echo "Welcome Habeby"` | Display any string to the screen<br>- Use the `>` operator to save text into a file. If the file exists, it will be wiped and replaced<br>- Use the `>>` operator to add text to the bottom of a file without deleting the current content<br>- You can quickly empty a file by echoing nothing into it: `echo "" > [file.txt]` |
 
 > [!WARNING]
 > In Linux, there is typically no Trash or Recycle Bin when using this command. Once you run `rm`, the data is generally unrecoverable.
