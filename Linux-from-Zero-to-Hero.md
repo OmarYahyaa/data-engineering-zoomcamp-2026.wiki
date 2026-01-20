@@ -27,18 +27,21 @@
 | `touch [file_name]` | Creates the file if missing, or updates its timestamps if it exists |
 | `rm [filename]` | Deletes a single file<br>- `-rf`: A powerful and dangerous combination used to delete a directory and all its contents |
 | `rmdir [dir_name]` | Removes a directory only if it’s empty |
-| `cat [filename.txt]` | Primarily used to read the content of files and print them directly to the terminal screen (standard output)<br>- `cat > [newfile.txt]`, then type your content. Press `Ctrl + D` to save and exit<br>- `cat >> [existingfile.txt]` to start typing text that will be added to the end of the file without deleting current data<br>- `cat [file1 file2] > [merged_file.txt] combines several files into a new one` |
-| `echo "Welcome Habeby"` | Display any string to the screen<br>- Use the `>` operator to save text into a file. If the file exists, it will be wiped and replaced<br>- Use the `>>` operator to add text to the bottom of a file without deleting the current content<br>- You can quickly empty a file by echoing nothing into it: `echo "" > [file.txt]` |
-| `sudo [command]` | Allows a permitted user to execute a command with the security privileges of the Superuser (also known as the root user) |
-| `cp` | Stands for "Copy." It is used to create a duplicate of a file or directory in a new location while keeping the original version intact<br>- Copy a file: `cp [source.txt] [destination.txt]` (This creates a second file with the new name)<br>- Copy to another folder: `cp [file.txt] [Documents/]` (This places a copy of the file inside the Documents folder)<br>- Copy and Rename: `cp [file.txt] [Documents/new_name.txt]` (Copies the file into a new folder and changes its name at the same time)<br>- `-r` (Recursive): Essential for copying directories.  |
-| `which [command]` | Used to identify the exact file system location of an executable program |
----
+|  |  |
+
 > [!WARNING]
 > In Linux, there is typically no Trash or Recycle Bin when using this command. Once you run `rm`, the data is generally unrecoverable.
 
 > [!TIP]
 > Use `rm -i` for confirmation before every deletion. This is highly recommended to prevent accidental data loss. 
 
+|  |  |
+| ---  | --- |
+| `cat [filename.txt]` | Primarily used to read the content of files and print them directly to the terminal screen (standard output)<br>- `cat > [newfile.txt]`, then type your content. Press `Ctrl + D` to save and exit<br>- `cat >> [existingfile.txt]` to start typing text that will be added to the end of the file without deleting current data<br>- `cat [file1 file2] > [merged_file.txt] combines several files into a new one` |
+| `echo "Welcome Habeby"` | Display any string to the screen<br>- Use the `>` operator to save text into a file. If the file exists, it will be wiped and replaced<br>- Use the `>>` operator to add text to the bottom of a file without deleting the current content<br>- You can quickly empty a file by echoing nothing into it: `echo "" > [file.txt]` |
+| `sudo [command]` | Allows a permitted user to execute a command with the security privileges of the Superuser (also known as the root user) |
+| `cp` | Stands for "Copy." It is used to create a duplicate of a file or directory in a new location while keeping the original version intact<br>- Copy a file: `cp [source.txt] [destination.txt]` (This creates a second file with the new name)<br>- Copy to another folder: `cp [file.txt] [Documents/]` (This places a copy of the file inside the Documents folder)<br>- Copy and Rename: `cp [file.txt] [Documents/new_name.txt]` (Copies the file into a new folder and changes its name at the same time)<br>- `-r` (Recursive): Essential for copying directories.  |
+| `which [command]` | Used to identify the exact file system location of an executable program |
 ---
 ### Shortcut Cheat Sheet
 
