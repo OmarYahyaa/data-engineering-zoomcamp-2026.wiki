@@ -11,8 +11,6 @@
 > - Adding `--help` flag after any command will display a built-in manual or "cheat sheet" for a specific command.
 
 * `> rmdir dir_name` # Removes a directory only if it’s empty
-* `> rm -rf path_to_dir` # Delete a directory even if it has files/subfolders
-* `> touch file_name` # Creates the file if missing, or updates its timestamps if it exists
 * `> echo "any_string_to_be_written" > file_name` # Write (overwrite) a file
 * `> echo "any_string_to_be_written" >> file_name` # Append to a file i.e write it in newline
 * `> echo 'PS1="> "'  > ~/.bashrc` # Overwrites your entire bash configuration and simplifies your terminal prompt 
@@ -32,6 +30,15 @@
 | `man [command]` | Opens the official, comprehensive reference manual for any command. It is much more detailed than `--help` |
 | `history` | Displays a numbered list of your past commands, allowing you to recall, reuse, or edit them without retyping<br> - `-c`: Clears the entire history list for the current session |
 | `mkdir [folder_name]` | Creates a single folder in your current directory<br>- `mkdir [folder1] [folder2]`: Creates multiple folders at once by separating names with a space<br>- `-p` (Parents): This is the most powerful flag for mkdir. It allows you to create a "nested" path of folders all at once<br>- `-v` (Verbose): Prints a message to the screen for every folder it creates, confirming the action was successful<br>- You can create a directory starting with a dot to make it a hidden directory |
+| `touch [file_name]` | Creates the file if missing, or updates its timestamps if it exists |
+| `rm [filename]` | Deletes a single file<br>- `-rf`: A powerful and dangerous combination used to delete a directory and all its contents |
+| `rmdir [dir_name]` | Removes a directory only if it’s empty |
+
+> [!WARNING]
+> In Linux, there is typically no Trash or Recycle Bin when using this command. Once you run `rm`, the data is generally unrecoverable.
+
+> [!TIP]
+> Use `rm -i` for confirmation before every deletion. This is highly recommended to prevent accidental data loss. 
 
 ### Shortcut Cheat Sheet
 
