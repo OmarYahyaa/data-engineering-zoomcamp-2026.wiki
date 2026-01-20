@@ -1,3 +1,4 @@
+<h1 align="center">Linux from Zero to Hero</h1>
 
 > [!NOTE]
 > ### Quick rules (Bash/Linux)
@@ -17,6 +18,8 @@
 * `> echo 'PS1="> "'  > ~/.bashrc` # Overwrites your entire bash configuration and simplifies your terminal prompt 
 * `> mv old_dir_name new_dir_name` # Renames the directory with everything inside it
 
+### Commands Cheat Sheet
+
 | Command | Description |
 | :---:  | --- |
 | `whoami` | Displays the username of the person currently logged into the shell session |
@@ -30,6 +33,7 @@
 | `history` | Displays a numbered list of your past commands, allowing you to recall, reuse, or edit them without retyping<br> - `-c`: Clears the entire history list for the current session |
 | `mkdir [folder_name]` | Creates a single folder in your current directory<br>- `mkdir [folder1] [folder2]`: Creates multiple folders at once by separating names with a space<br>- `-p` (Parents): This is the most powerful flag for mkdir. It allows you to create a "nested" path of folders all at once<br>- `-v` (Verbose): Prints a message to the screen for every folder it creates, confirming the action was successful<br>- You can create a directory starting with a dot to make it a hidden directory |
 
+### Shortcut Cheat Sheet
 
 | Shortcut | Description |
 | :---:  | --- |
