@@ -48,5 +48,7 @@
 | `Ctrl + L` | Clears the visible terminal screen |
 | `Ctrl + Alt + T` | Instantly open a new Terminal or Command Prompt window |
 | `Ctrl + L` | Clears the visible terminal screen |
+| `Ctrl + D` | - It tells a program that you have finished entering data<br>- Log you out of the current shell session or close the terminal window entirely |
+
 
 
