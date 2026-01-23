@@ -50,6 +50,7 @@
 | `Up Arrow (↑)` | Scrolls backwards through your history (shows the most recent command first) |
 | `Ctrl + A` | Instantly moves your cursor to the beginning of the line you are currently typing |
 | `Ctrl + E` | Instantly moves your cursor to the very end of the current line |
+| `Ctrl + K` | Deletes (or "kills") all text from the current cursor position to the end of the line |
 | `Tab` | Automatically completes the names of commands, files, or directories as you type |
 | `Ctrl + L` | Clears the visible terminal screen |
 | `Ctrl + Alt + T` | Instantly open a new Terminal or Command Prompt window |
@@ -57,6 +58,5 @@
 | `Ctrl + D` | - It tells a program that you have finished entering data<br>- Log you out of the current shell session or close the terminal window entirely |
 
 ---
-Ctrl + A
 
 
